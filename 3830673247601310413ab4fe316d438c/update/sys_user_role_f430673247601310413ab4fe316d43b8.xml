@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>HR Admin</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>LEWuMOdnKPlUFUevYKoxL9Rc3dyL3ffo1C5YrJMDkaU=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_901748_leave_m_0.hr_admin</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>hr_admin</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-18 11:17:41</sys_created_on>
+        <sys_id>f430673247601310413ab4fe316d43b8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_901748_leave_m_0.hr_admin</sys_name>
+        <sys_package display_value="Leave Management System" source="x_901748_leave_m_0">3830673247601310413ab4fe316d438c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Leave Management System">3830673247601310413ab4fe316d438c</sys_scope>
+        <sys_update_name>sys_user_role_f430673247601310413ab4fe316d43b8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-18 11:17:41</sys_updated_on>
+    </sys_user_role>
+</record_update>

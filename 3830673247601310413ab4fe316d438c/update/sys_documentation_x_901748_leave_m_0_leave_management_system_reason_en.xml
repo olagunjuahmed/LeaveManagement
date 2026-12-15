@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="reason" label="Reason" language="en" table="x_901748_leave_m_0_leave_management_system">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>reason</element>
+            <help/>
+            <hint/>
+            <label>Reason</label>
+            <language>en</language>
+            <name>x_901748_leave_m_0_leave_management_system</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-18 11:36:51</sys_created_on>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_name>Reason</sys_name>
+            <sys_package display_value="Leave Management System" source="x_901748_leave_m_0">3830673247601310413ab4fe316d438c</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Leave Management System">3830673247601310413ab4fe316d438c</sys_scope>
+            <sys_update_name>sys_documentation_x_901748_leave_m_0_leave_management_system_reason_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-18 11:36:52</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

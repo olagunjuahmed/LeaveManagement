@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="INSERT_OR_UPDATE">
+        <inactive>false</inactive>
+        <order>300</order>
+        <published_ref/>
+        <question display_value="Type of leave">7583637a47601310413ab4fe316d4373</question>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-18 11:35:41</sys_created_on>
+        <sys_id>f8546fba47601310413ab4fe316d4346</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Sick</sys_name>
+        <sys_package display_value="Leave Management System" source="x_901748_leave_m_0">3830673247601310413ab4fe316d438c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Leave Management System">3830673247601310413ab4fe316d438c</sys_scope>
+        <sys_update_name>question_choice_f8546fba47601310413ab4fe316d4346</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-18 11:35:41</sys_updated_on>
+        <text>Sick</text>
+        <value>sick</value>
+    </question_choice>
+    <fx_price action="delete_multiple" query="id=f8546fba47601310413ab4fe316d4346"/>
+</record_update>

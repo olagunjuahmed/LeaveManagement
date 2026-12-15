@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
+    <sc_cat_item_category action="DELETE">
+        <sc_cat_item display_value="Apply Leave">a26227b647601310413ab4fe316d43f9</sc_cat_item>
+        <sc_category display_value="Can We Help You?">e15706fc0a0a0aa7007fc21e1ab70c2f</sc_category>
+        <sys_class_name>sc_cat_item_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-18 11:38:00</sys_created_on>
+        <sys_id>2ed4a33e47601310413ab4fe316d43f9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Can We Help You?.Apply Leave</sys_name>
+        <sys_package display_value="Leave Management System" source="x_901748_leave_m_0">3830673247601310413ab4fe316d438c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Leave Management System">3830673247601310413ab4fe316d438c</sys_scope>
+        <sys_update_name>sc_cat_item_category_2ed4a33e47601310413ab4fe316d43f9</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-18 11:38:00</sys_updated_on>
+    </sc_cat_item_category>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Leave Management System">3830673247601310413ab4fe316d438c</application>
+        <file_path/>
+        <instance_id>e82a8fa6fba147d40921f633beefdc30</instance_id>
+        <instance_name>dev411484</instance_name>
+        <name>sc_cat_item_category_2ed4a33e47601310413ab4fe316d43f9</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category"><sc_cat_item_category action="INSERT_OR_UPDATE"><sc_cat_item display_value="Apply Leave">a26227b647601310413ab4fe316d43f9</sc_cat_item><sc_category display_value="Can We Help You?">e15706fc0a0a0aa7007fc21e1ab70c2f</sc_category><sys_class_name>sc_cat_item_category</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-18 11:38:00</sys_created_on><sys_id>2ed4a33e47601310413ab4fe316d43f9</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Can We Help You?.Apply Leave</sys_name><sys_package display_value="Leave Management System" source="x_901748_leave_m_0">3830673247601310413ab4fe316d438c</sys_package><sys_policy/><sys_scope display_value="Leave Management System">3830673247601310413ab4fe316d438c</sys_scope><sys_update_name>sc_cat_item_category_2ed4a33e47601310413ab4fe316d43f9</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-18 11:38:00</sys_updated_on></sc_cat_item_category></record_update>]]></payload>
+        <payload_hash>443899762</payload_hash>
+        <record_name>Can We Help You?.Apply Leave</record_name>
+        <reverted_from/>
+        <source>3830673247601310413ab4fe316d43ae</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-18 11:38:00</sys_created_on>
+        <sys_id>6ed4e33e47601310413ab4fe316d4300</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a1ee73112e0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-18 11:38:00</sys_updated_on>
+        <type>Catalog Item Category</type>
+        <update_guid>2ad4a33eb9601310f6942a50199461ff</update_guid>
+        <update_guid_history>2ad4a33eb9601310f6942a50199461ff:443899762</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Can We Help You?.Apply Leave">2805ab3e47601310413ab4fe316d4310</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-18 11:38:41</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_category">sc_cat_item_category</sys_db_object>
+        <sys_id>0868e90f78ea432382e08794935103a1</sys_id>
+        <sys_metadata>2ed4a33e47601310413ab4fe316d43f9</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Can We Help You?.Apply Leave</sys_name>
+        <sys_package display_value="Leave Management System" source="x_901748_leave_m_0">3830673247601310413ab4fe316d438c</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Leave Management System">3830673247601310413ab4fe316d438c</sys_scope>
+        <sys_scope_delete display_value="">0183e826cd9d408b8edc0ca966445af1</sys_scope_delete>
+        <sys_update_name>sc_cat_item_category_2ed4a33e47601310413ab4fe316d43f9</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_category_2ed4a33e47601310413ab4fe316d43f9">6ed4e33e47601310413ab4fe316d4300</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-18 11:38:41</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

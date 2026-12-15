@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="65d02f7247601310413ab4fe316d43d0" extends="task" label="Leave Management System" max_length="40" name="x_901748_leave_m_0_leave_management_system" type="collection">
+        <element label="Start Date" max_length="40" name="start_date" type="glide_date"/>
+        <element label="End Date" max_length="40" name="end_date" type="glide_date"/>
+        <element choice="3" default="applied" label="Status" max_length="255" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Applied" sequence="0" value="applied"/>
+                <element inactive_on_update="false" label="Approved" sequence="1" value="approved"/>
+                <element inactive_on_update="false" label="Rejected" sequence="2" value="rejected"/>
+            </choice>
+        </element>
+        <element choice="3" label="Leave Type" max_length="40" name="leave_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Sick" sequence="2" value="sick"/>
+                <element inactive_on_update="false" label="Casual" sequence="1" value="casual"/>
+                <element inactive_on_update="false" label="Personal" sequence="0" value="personal"/>
+            </choice>
+        </element>
+        <element label="Employee" max_length="32" name="employee" reference="sys_user" type="reference"/>
+        <element label="Reason" max_length="200" name="reason" type="string"/>
+    </element>
+</database>
